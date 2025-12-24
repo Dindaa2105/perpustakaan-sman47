@@ -1,0 +1,41 @@
+# 📚 Sistem Perpustakaan SMAN 47 Jakarta
+
+Aplikasi perpustakaan berbasis Python dengan GUI Tkinter.
+
+## 🎯 Fitur
+- Login Admin
+- Input Peminjaman Buku
+- Pengembalian Buku
+- Data Siswa & Buku
+- Database SQLite
+
+## 📥 Download & Install
+
+### Untuk User (Tidak Perlu Python)
+1. Download file `perpustakaan.exe` dari [Releases](../../releases)
+2. Double-click untuk menjalankan
+3. Login dengan:
+   - Username: `admin`
+   - Password: `admin123`
+
+### Untuk Developer
+```bash
+# Clone repository
+git clone https://github.com/username/perpustakaan-sman47.git
+cd perpustakaan-sman47
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Jalankan aplikasi
+python perpustakaan.py
+```
+
+## 🛠️ Build .exe Sendiri
+```bash
+pip install pyinstaller
+pyinstaller --onefile --windowed perpustakaan.py
+```
+
+## 📄 Lisensi
+© 2025 SMAN 47 Jakarta - Created By Pkm Universitas Pamulang
